@@ -1,10 +1,12 @@
-# React Mapping Example
+# Evangadi Menu Practice
 
-This is a small React practice project from my Evangadi coursework, focused on rendering lists with the `map` function. The app lives in the `mapping-example` folder.
+This repo holds React practice work from my Evangadi coursework. There are two folders here.
 
-It shows an Emojipedia page with a heading and emoji entry cards. Honest note: this is still the starting stage — `App.jsx` currently renders a single hard-coded entry, and the next step is to map over the emoji data to render all the entries. I am keeping it here to come back and finish it.
+`evangadi-menu-starter-code` is the starter code for a restaurant menu page — it has the menu data, images, and HTML/CSS to build from. `mapping-example` is a small React app focused on rendering lists with the `map` function; it shows an Emojipedia page with emoji entry cards.
 
-## How to run it
+Honest note: both are still at the starting stage. In `mapping-example`, `App.jsx` currently renders a single hard-coded entry, and the next step is to map over the data to render all the entries. I am keeping this here to come back and finish it.
+
+## How to run the mapping example
 
 You need Node.js:
 
